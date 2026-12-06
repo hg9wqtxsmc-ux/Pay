@@ -1,0 +1,28 @@
+PayFace — mise en ligne (HTTPS) pour l'installer sur l'écran d'accueil de l'iPhone
+
+Ce dossier contient l'application complète. Envoyez TOUS ces fichiers, sans changer leurs noms,
+dans un dossier d'un hébergement statique. L'application fonctionne aussi dans un sous-dossier
+(exemple : https://monnom.github.io/payface/).
+
+Option A — GitHub Pages (gratuit, depuis l'iPhone)
+1. Décompressez l'archive dans l'app Fichiers.
+2. Sur github.com (Safari), créez un compte puis un dépôt public nommé « payface ».
+3. Sur la page du dépôt vide, choisissez « uploading an existing file », sélectionnez tous les fichiers
+   décompressés (fichiers, pas le dossier), puis « Commit changes ».
+4. Réglages du dépôt > Pages > Source : « Deploy from a branch », branche « main », dossier « / (root) », Enregistrer.
+5. Après une à deux minutes, l'adresse https://VOTRENOM.github.io/payface/ est active.
+
+Option B — Netlify ou Cloudflare Pages : envoyez le dossier décompressé (« Deploy manually » / « Direct upload »).
+
+Installation sur l'iPhone
+1. Ouvrez l'adresse dans Safari (pas dans une autre application).
+2. Partager > « Sur l'écran d'accueil ». Ouvrez ensuite PayFace par cette icône.
+3. Notifications : Paramètres iPhone > PayFace, ou la page Notifications de l'app (iOS 16.4 ou plus, icône installée).
+
+À savoir
+- Les comptes créés dans PHPWin ne sont pas repris : l'adresse change, la base démarre vide.
+- Les données restent sur l'iPhone. Gardez l'application installée sur l'écran d'accueil : Safari peut effacer
+  les données d'un simple site non utilisé pendant 7 jours, pas celles d'une application installée.
+- Tout le monde peut ouvrir l'adresse (comptes séparés, données locales à chaque appareil). Argent fictif uniquement.
+- Mise à jour : remplacez les fichiers sur l'hébergement, puis dans l'app touchez « Mettre à jour PayFace ».
+- Contacts et torche : indisponibles dans Safari, il faut la version native.
