@@ -2,7 +2,7 @@
   "id": "./", "name": "PayFace", "short_name": "PayFace", "lang": "fr",
   "description": "Paiement par reconnaissance faciale. Argent fictif.",
   "start_url": "./", "scope": "./", "display": "standalone", "orientation": "portrait",
-  "background_color": "#F7F9F8", "theme_color": "#FFFFFF",
+  "background_color": "#F7F9F8", "theme_color": "#168B55",
   "icons": [
     { "src": "./icon-192.png", "sizes": "192x192", "type": "image/png" },
     { "src": "./icon-512.png", "sizes": "512x512", "type": "image/png" },

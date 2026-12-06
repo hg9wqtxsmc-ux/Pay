@@ -20,6 +20,8 @@ Installation sur l'iPhone
 3. Notifications : Paramètres iPhone > PayFace, ou la page Notifications de l'app (iOS 16.4 ou plus, icône installée).
 
 À savoir
+- Barre d'état de l'iPhone : après une mise à jour, supprimez l'icône PayFace de l'écran d'accueil puis ajoutez-la de nouveau
+  (iOS mémorise le réglage de la barre d'état à l'ajout).
 - Les comptes créés dans PHPWin ne sont pas repris : l'adresse change, la base démarre vide.
 - Les données restent sur l'iPhone. Gardez l'application installée sur l'écran d'accueil : Safari peut effacer
   les données d'un simple site non utilisé pendant 7 jours, pas celles d'une application installée.
