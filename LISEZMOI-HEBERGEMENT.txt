@@ -1,5 +1,9 @@
 PayFace — mise en ligne (HTTPS) pour l'installer sur l'écran d'accueil de l'iPhone
 
+IMPORTANT : l'application a maintenant besoin du SERVEUR (comptes et données partagés entre téléphones).
+Déployez d'abord le serveur (archive payface-serveur, dépôt PRIVÉ, voir son LISEZMOI-SERVEUR.md), puis ouvrez le fichier
+config.js de ce dépôt et écrivez l'adresse du serveur : window.PAYFACE_API = "https://...";
+
 Ce dossier contient l'application complète. Envoyez TOUS ces fichiers, sans changer leurs noms,
 dans un dossier d'un hébergement statique. L'application fonctionne aussi dans un sous-dossier
 (exemple : https://monnom.github.io/payface/).
@@ -22,9 +26,8 @@ Installation sur l'iPhone
 À savoir
 - Barre d'état de l'iPhone : après une mise à jour, supprimez l'icône PayFace de l'écran d'accueil puis ajoutez-la de nouveau
   (iOS mémorise le réglage de la barre d'état à l'ajout).
-- Les comptes créés dans PHPWin ne sont pas repris : l'adresse change, la base démarre vide.
-- Les données restent sur l'iPhone. Gardez l'application installée sur l'écran d'accueil : Safari peut effacer
-  les données d'un simple site non utilisé pendant 7 jours, pas celles d'une application installée.
+- Les comptes créés avec les anciennes versions (stockage local) ne sont pas repris : les comptes sont maintenant sur le serveur.
+- Les données sont sur le serveur, pas sur le téléphone : changer de téléphone ne fait rien perdre.
 - Tout le monde peut ouvrir l'adresse (comptes séparés, données locales à chaque appareil). Argent fictif uniquement.
 - Mise à jour : remplacez les fichiers sur l'hébergement, puis dans l'app touchez « Mettre à jour PayFace ».
 - Contacts et torche : indisponibles dans Safari, il faut la version native.
