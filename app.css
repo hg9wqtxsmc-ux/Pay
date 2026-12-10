@@ -527,9 +527,6 @@
   .w-72 {
     width: calc(var(--spacing) * 72);
   }
-  .w-\[7\.5rem\] {
-    width: 7.5rem;
-  }
   .w-\[22px\] {
     width: 22px;
   }
