@@ -1,5 +1,5 @@
-// b521d0a12e et __FILES__ sont remplacés à la compilation.
-const CACHE = 'payface-b521d0a12e';
+// f66b4ba7b6 et __FILES__ sont remplacés à la compilation.
+const CACHE = 'payface-f66b4ba7b6';
 const FILES = ["./app.css","./app.js","./apple-touch-icon.png","./face-api.js","./face_landmark_68_tiny_model-weights_manifest.json","./face_landmark_68_tiny_model.bin","./face_recognition_model-weights_manifest.json","./face_recognition_model.bin","./icon-192.png","./icon-512.png","./icon-maskable-512.png","./index.html","./inter-400.woff","./inter-600.woff","./inter-700.woff","./jsqr.js","./manifest.webmanifest","./qrcode.js","./splash-1284x2778.png","./tiny_face_detector_model-weights_manifest.json","./tiny_face_detector_model.bin"];
 
 self.addEventListener('install', (e) => {
