@@ -1,5 +1,5 @@
-// 7a9c76b8e6 et __FILES__ sont remplacés à la compilation.
-const CACHE = 'payface-7a9c76b8e6';
+// 9c3ad630f6 et __FILES__ sont remplacés à la compilation.
+const CACHE = 'payface-9c3ad630f6';
 const FILES = ["./app.css","./app.js","./apple-touch-icon.png","./face-api.js","./face_landmark_68_tiny_model-weights_manifest.json","./face_landmark_68_tiny_model.bin","./face_recognition_model-weights_manifest.json","./face_recognition_model.bin","./icon-192.png","./icon-512.png","./icon-maskable-512.png","./index.html","./inter-400.woff","./inter-600.woff","./inter-700.woff","./jsqr.js","./manifest.webmanifest","./qrcode.js","./splash-1284x2778.png","./tiny_face_detector_model-weights_manifest.json","./tiny_face_detector_model.bin"];
 
 self.addEventListener('install', (e) => {
@@ -20,10 +20,10 @@ self.addEventListener('fetch', (e) => {
   }));
 });
 
-// Notifications : affichées par l'application (showNotification) ou reçues d'un serveur push si un jour il en existe un.
+// Notifications : affichées par l'application ouverte (showNotification) ou reçues du serveur (Web Push) application fermée.
 self.addEventListener('push', (e) => {
   const d = (() => { try { return e.data.json(); } catch { return {}; } })();
-  e.waitUntil(self.registration.showNotification(d.title || 'PayFace', { body: d.body || '', icon: './icon-192.png', badge: './icon-192.png' }));
+  e.waitUntil(self.registration.showNotification(d.title || 'PayFace', { body: d.body || '', tag: d.tag, icon: './icon-192.png', badge: './icon-192.png' }));
 });
 self.addEventListener('notificationclick', (e) => {
   e.notification.close();
