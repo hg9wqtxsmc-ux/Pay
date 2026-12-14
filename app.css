@@ -284,6 +284,9 @@
   .inset-y-0 {
     inset-block: 0px;
   }
+  .-top-1\.5 {
+    top: calc(var(--spacing) * -1.5);
+  }
   .-top-28 {
     top: calc(var(--spacing) * -28);
   }
@@ -304,6 +307,9 @@
   }
   .top-\[-14px\] {
     top: -14px;
+  }
+  .-right-1\.5 {
+    right: calc(var(--spacing) * -1.5);
   }
   .-right-6 {
     right: calc(var(--spacing) * -6);
@@ -328,9 +334,6 @@
   }
   .-bottom-6 {
     bottom: calc(var(--spacing) * -6);
-  }
-  .-bottom-12 {
-    bottom: calc(var(--spacing) * -12);
   }
   .bottom-0 {
     bottom: 0px;
@@ -404,6 +407,9 @@
   .-mt-6 {
     margin-top: calc(var(--spacing) * -6);
   }
+  .-mt-14 {
+    margin-top: calc(var(--spacing) * -14);
+  }
   .-mt-20 {
     margin-top: calc(var(--spacing) * -20);
   }
@@ -434,17 +440,20 @@
   .mb-1 {
     margin-bottom: var(--spacing);
   }
+  .mb-2 {
+    margin-bottom: calc(var(--spacing) * 2);
+  }
   .mb-4 {
     margin-bottom: calc(var(--spacing) * 4);
-  }
-  .mb-10 {
-    margin-bottom: calc(var(--spacing) * 10);
   }
   .-ml-2 {
     margin-left: calc(var(--spacing) * -2);
   }
   .-ml-3 {
     margin-left: calc(var(--spacing) * -3);
+  }
+  .ml-2 {
+    margin-left: calc(var(--spacing) * 2);
   }
   .ml-auto {
     margin-left: auto;
@@ -587,8 +596,8 @@
   .h-\[88vw\] {
     height: 88vw;
   }
-  .h-\[116px\] {
-    height: 116px;
+  .h-\[112px\] {
+    height: 112px;
   }
   .h-\[calc\(104px\+env\(safe-area-inset-bottom\)\)\] {
     height: calc(104px + env(safe-area-inset-bottom));
@@ -610,6 +619,9 @@
   }
   .min-h-5 {
     min-height: calc(var(--spacing) * 5);
+  }
+  .min-h-8 {
+    min-height: calc(var(--spacing) * 8);
   }
   .min-h-9 {
     min-height: calc(var(--spacing) * 9);
@@ -731,8 +743,8 @@
   .w-\[104px\] {
     width: 104px;
   }
-  .w-\[116px\] {
-    width: 116px;
+  .w-\[112px\] {
+    width: 112px;
   }
   .w-fit {
     width: fit-content;
@@ -766,6 +778,12 @@
   }
   .min-w-0 {
     min-width: 0px;
+  }
+  .min-w-6 {
+    min-width: calc(var(--spacing) * 6);
+  }
+  .min-w-\[22px\] {
+    min-width: 22px;
   }
   .flex-1 {
     flex: 1;
@@ -1033,6 +1051,9 @@
     border-bottom-style: var(--tw-border-style);
     border-bottom-width: 1px;
   }
+  .\!border-brand {
+    border-color: var(--color-brand) !important;
+  }
   .border-black\/5 {
     border-color: color-mix(in srgb, #000 5%, transparent);
     @supports (color: color-mix(in lab, red, red)) {
@@ -1068,6 +1089,9 @@
   }
   .bg-\[\#E3EAE6\] {
     background-color: #E3EAE6;
+  }
+  .bg-\[\#FF3B30\] {
+    background-color: #FF3B30;
   }
   .bg-amber-50 {
     background-color: var(--color-amber-50);
@@ -1324,9 +1348,6 @@
   .px-6 {
     padding-inline: calc(var(--spacing) * 6);
   }
-  .px-7 {
-    padding-inline: calc(var(--spacing) * 7);
-  }
   .\!py-1 {
     padding-block: var(--spacing) !important;
   }
@@ -1356,6 +1377,9 @@
   }
   .py-6 {
     padding-block: calc(var(--spacing) * 6);
+  }
+  .py-8 {
+    padding-block: calc(var(--spacing) * 8);
   }
   .py-10 {
     padding-block: calc(var(--spacing) * 10);
@@ -1393,11 +1417,11 @@
   .pb-6 {
     padding-bottom: calc(var(--spacing) * 6);
   }
-  .pb-24 {
-    padding-bottom: calc(var(--spacing) * 24);
-  }
   .pb-32 {
     padding-bottom: calc(var(--spacing) * 32);
+  }
+  .pb-\[72px\] {
+    padding-bottom: 72px;
   }
   .pb-\[110px\] {
     padding-bottom: 110px;
@@ -1466,6 +1490,9 @@
   .text-\[11px\] {
     font-size: 11px;
   }
+  .text-\[12px\] {
+    font-size: 12px;
+  }
   .text-\[13px\] {
     font-size: 13px;
   }
@@ -1478,8 +1505,8 @@
   .text-\[34px\] {
     font-size: 34px;
   }
-  .text-\[44px\] {
-    font-size: 44px;
+  .text-\[40px\] {
+    font-size: 40px;
   }
   .leading-none {
     --tw-leading: 1;
@@ -1714,6 +1741,9 @@
   }
   .ring-brand {
     --tw-ring-color: var(--color-brand);
+  }
+  .ring-white {
+    --tw-ring-color: var(--color-white);
   }
   .blur-xl {
     --tw-blur: blur(var(--blur-xl));
@@ -2041,7 +2071,7 @@ html[data-theme="dark"] {
   --color-mint: #173226;
   --color-forest: #3CC585;
 }
-html[data-theme="dark"] :is(.hero, .bg-brand, .bg-forest, .bg-red-600, .bg-red-500, .status-fill, [class*="bg-black/4"], [class*="bg-black/5"]:is(.text-white)) {
+html[data-theme="dark"] :is(.hero, .bg-brand, .bg-forest, .bg-red-600, .bg-red-500, .status-fill, .keepwhite, [class*="bg-black/4"], [class*="bg-black/5"]:is(.text-white)) {
   --color-white: #fff;
 }
 html[data-theme="dark"] .bg-forest {
@@ -2062,6 +2092,41 @@ html[data-theme="dark"] .shadow-2xl {
 }
 html[data-theme="dark"] img.invert-dark {
   filter: invert(1);
+}
+html[data-skin="feuille"] body {
+  background-image: radial-gradient(circle 220px at 100% 0, color-mix(in srgb, #E8F5EE 90%, transparent), transparent 70%), radial-gradient(circle 260px at 0 100%, color-mix(in srgb, #E8F5EE 80%, transparent), transparent 70%);
+  @supports (color: color-mix(in lab, red, red)) {
+    background-image: radial-gradient(circle 220px at 100% 0, color-mix(in srgb, var(--color-mint) 90%, transparent), transparent 70%), radial-gradient(circle 260px at 0 100%, color-mix(in srgb, var(--color-mint) 80%, transparent), transparent 70%);
+  }
+  background-attachment: fixed;
+}
+html[data-skin="feuille"] .bg-ink:not(.keep-ink) {
+  background-color: var(--color-brand);
+}
+html[data-skin="feuille"] input.bg-black\/5, html[data-skin="feuille"] select.bg-black\/5, html[data-skin="feuille"] textarea.bg-black\/5 {
+  background-color: var(--color-white);
+  border: 1.5px solid color-mix(in srgb, #168B55 22%, transparent);
+  @supports (color: color-mix(in lab, red, red)) {
+    border: 1.5px solid color-mix(in srgb, var(--color-brand) 22%, transparent);
+  }
+  border-radius: 18px;
+}
+html[data-skin="feuille"] section.rounded-\[28px\] {
+  border: 1px solid color-mix(in srgb, #168B55 10%, transparent);
+  @supports (color: color-mix(in lab, red, red)) {
+    border: 1px solid color-mix(in srgb, var(--color-brand) 10%, transparent);
+  }
+  box-shadow: 0 6px 24px rgb(16 107 66 / .06);
+}
+html[data-skin="feuille"] h1 {
+  font-size: 1.5rem;
+  line-height: 1.2;
+}
+html[data-skin="feuille"] [role="dialog"] > div {
+  border-radius: 32px;
+}
+html[data-skin="feuille"] .ft-pill {
+  border-radius: 9999px;
 }
 @property --tw-translate-x {
   syntax: "*";
