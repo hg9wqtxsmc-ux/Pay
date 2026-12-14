@@ -296,9 +296,6 @@
   .top-2 {
     top: calc(var(--spacing) * 2);
   }
-  .top-3 {
-    top: calc(var(--spacing) * 3);
-  }
   .top-3\.5 {
     top: calc(var(--spacing) * 3.5);
   }
@@ -328,9 +325,6 @@
   }
   .right-2 {
     right: calc(var(--spacing) * 2);
-  }
-  .right-3 {
-    right: calc(var(--spacing) * 3);
   }
   .-bottom-6 {
     bottom: calc(var(--spacing) * -6);
@@ -407,8 +401,8 @@
   .-mt-6 {
     margin-top: calc(var(--spacing) * -6);
   }
-  .-mt-14 {
-    margin-top: calc(var(--spacing) * -14);
+  .-mt-10 {
+    margin-top: calc(var(--spacing) * -10);
   }
   .-mt-20 {
     margin-top: calc(var(--spacing) * -20);
@@ -418,6 +412,9 @@
   }
   .mt-1 {
     margin-top: var(--spacing);
+  }
+  .mt-1\.5 {
+    margin-top: calc(var(--spacing) * 1.5);
   }
   .mt-2 {
     margin-top: calc(var(--spacing) * 2);
@@ -464,6 +461,12 @@
     -webkit-box-orient: vertical;
     -webkit-line-clamp: 1;
   }
+  .line-clamp-2 {
+    overflow: hidden;
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 2;
+  }
   .block {
     display: block;
   }
@@ -485,11 +488,11 @@
   .inline-block {
     display: inline-block;
   }
-  .inline-flex {
-    display: inline-flex;
-  }
   .table {
     display: table;
+  }
+  .aspect-\[1\.15\] {
+    aspect-ratio: 1.15;
   }
   .aspect-\[3\/5\] {
     aspect-ratio: 3/5;
@@ -503,17 +506,14 @@
   .\!h-11 {
     height: calc(var(--spacing) * 11) !important;
   }
-  .h-1 {
-    height: var(--spacing);
-  }
   .h-1\.5 {
     height: calc(var(--spacing) * 1.5);
   }
   .h-2\.5 {
     height: calc(var(--spacing) * 2.5);
   }
-  .h-3 {
-    height: calc(var(--spacing) * 3);
+  .h-3\.5 {
+    height: calc(var(--spacing) * 3.5);
   }
   .h-4 {
     height: calc(var(--spacing) * 4);
@@ -563,6 +563,9 @@
   .h-40 {
     height: calc(var(--spacing) * 40);
   }
+  .h-44 {
+    height: calc(var(--spacing) * 44);
+  }
   .h-48 {
     height: calc(var(--spacing) * 48);
   }
@@ -581,8 +584,14 @@
   .h-80 {
     height: calc(var(--spacing) * 80);
   }
+  .h-\[3px\] {
+    height: 3px;
+  }
   .h-\[22px\] {
     height: 22px;
+  }
+  .h-\[52px\] {
+    height: 52px;
   }
   .h-\[58px\] {
     height: 58px;
@@ -590,20 +599,20 @@
   .h-\[68px\] {
     height: 68px;
   }
-  .h-\[72px\] {
-    height: 72px;
-  }
   .h-\[88vw\] {
     height: 88vw;
   }
-  .h-\[112px\] {
-    height: 112px;
+  .h-\[92px\] {
+    height: 92px;
   }
   .h-\[calc\(104px\+env\(safe-area-inset-bottom\)\)\] {
     height: calc(104px + env(safe-area-inset-bottom));
   }
   .h-full {
     height: 100%;
+  }
+  .max-h-0 {
+    max-height: 0px;
   }
   .max-h-32 {
     max-height: calc(var(--spacing) * 32);
@@ -619,9 +628,6 @@
   }
   .min-h-5 {
     min-height: calc(var(--spacing) * 5);
-  }
-  .min-h-8 {
-    min-height: calc(var(--spacing) * 8);
   }
   .min-h-9 {
     min-height: calc(var(--spacing) * 9);
@@ -659,8 +665,8 @@
   .w-2\.5 {
     width: calc(var(--spacing) * 2.5);
   }
-  .w-3 {
-    width: calc(var(--spacing) * 3);
+  .w-3\.5 {
+    width: calc(var(--spacing) * 3.5);
   }
   .w-4 {
     width: calc(var(--spacing) * 4);
@@ -710,6 +716,9 @@
   .w-40 {
     width: calc(var(--spacing) * 40);
   }
+  .w-44 {
+    width: calc(var(--spacing) * 44);
+  }
   .w-48 {
     width: calc(var(--spacing) * 48);
   }
@@ -734,17 +743,17 @@
   .w-\[68px\] {
     width: 68px;
   }
+  .w-\[76px\] {
+    width: 76px;
+  }
   .w-\[84px\] {
     width: 84px;
   }
   .w-\[88vw\] {
     width: 88vw;
   }
-  .w-\[104px\] {
-    width: 104px;
-  }
-  .w-\[112px\] {
-    width: 112px;
+  .w-\[92px\] {
+    width: 92px;
   }
   .w-fit {
     width: fit-content;
@@ -781,6 +790,9 @@
   }
   .min-w-6 {
     min-width: calc(var(--spacing) * 6);
+  }
+  .min-w-11 {
+    min-width: calc(var(--spacing) * 11);
   }
   .min-w-\[22px\] {
     min-width: 22px;
@@ -920,6 +932,9 @@
   .gap-2 {
     gap: calc(var(--spacing) * 2);
   }
+  .gap-2\.5 {
+    gap: calc(var(--spacing) * 2.5);
+  }
   .gap-3 {
     gap: calc(var(--spacing) * 3);
   }
@@ -946,6 +961,9 @@
   }
   .gap-y-5 {
     row-gap: calc(var(--spacing) * 5);
+  }
+  .self-end {
+    align-self: flex-end;
   }
   .justify-self-start {
     justify-self: flex-start;
@@ -976,26 +994,20 @@
   .rounded-\[5px\] {
     border-radius: 5px;
   }
+  .rounded-\[20px\] {
+    border-radius: 20px;
+  }
   .rounded-\[22px\] {
     border-radius: 22px;
   }
   .rounded-\[24px\] {
     border-radius: 24px;
   }
-  .rounded-\[26px\] {
-    border-radius: 26px;
-  }
   .rounded-\[28px\] {
     border-radius: 28px;
   }
-  .rounded-\[30px\] {
-    border-radius: 30px;
-  }
   .rounded-\[32px\] {
     border-radius: 32px;
-  }
-  .rounded-\[36px\] {
-    border-radius: 36px;
   }
   .rounded-full {
     border-radius: calc(infinity * 1px);
@@ -1010,9 +1022,9 @@
     border-top-left-radius: 0.25rem;
     border-top-right-radius: 0.25rem;
   }
-  .rounded-t-\[32px\] {
-    border-top-left-radius: 32px;
-    border-top-right-radius: 32px;
+  .rounded-t-\[24px\] {
+    border-top-left-radius: 24px;
+    border-top-right-radius: 24px;
   }
   .rounded-tr-lg {
     border-top-right-radius: var(--radius-lg);
@@ -1074,12 +1086,6 @@
   }
   .border-white {
     border-color: var(--color-white);
-  }
-  .border-white\/50 {
-    border-color: color-mix(in srgb, #fff 50%, transparent);
-    @supports (color: color-mix(in lab, red, red)) {
-      border-color: color-mix(in oklab, var(--color-white) 50%, transparent);
-    }
   }
   .\!bg-amber-300 {
     background-color: var(--color-amber-300) !important;
@@ -1393,17 +1399,23 @@
   .pt-4 {
     padding-top: calc(var(--spacing) * 4);
   }
+  .pt-5 {
+    padding-top: calc(var(--spacing) * 5);
+  }
   .pt-6 {
     padding-top: calc(var(--spacing) * 6);
-  }
-  .pt-7 {
-    padding-top: calc(var(--spacing) * 7);
   }
   .pr-4 {
     padding-right: calc(var(--spacing) * 4);
   }
   .pr-5 {
     padding-right: calc(var(--spacing) * 5);
+  }
+  .pr-6 {
+    padding-right: calc(var(--spacing) * 6);
+  }
+  .pb-0\.5 {
+    padding-bottom: calc(var(--spacing) * 0.5);
   }
   .pb-1 {
     padding-bottom: var(--spacing);
@@ -1417,11 +1429,11 @@
   .pb-6 {
     padding-bottom: calc(var(--spacing) * 6);
   }
+  .pb-12 {
+    padding-bottom: calc(var(--spacing) * 12);
+  }
   .pb-32 {
     padding-bottom: calc(var(--spacing) * 32);
-  }
-  .pb-\[72px\] {
-    padding-bottom: 72px;
   }
   .pb-\[110px\] {
     padding-bottom: 110px;
@@ -1447,6 +1459,10 @@
   .\!text-2xl {
     font-size: var(--text-2xl) !important;
     line-height: var(--tw-leading, var(--text-2xl--line-height)) !important;
+  }
+  .\!text-lg {
+    font-size: var(--text-lg) !important;
+    line-height: var(--tw-leading, var(--text-lg--line-height)) !important;
   }
   .text-2xl {
     font-size: var(--text-2xl);
@@ -1490,23 +1506,17 @@
   .text-\[11px\] {
     font-size: 11px;
   }
-  .text-\[12px\] {
-    font-size: 12px;
-  }
   .text-\[13px\] {
     font-size: 13px;
   }
   .text-\[15px\] {
     font-size: 15px;
   }
-  .text-\[17px\] {
-    font-size: 17px;
+  .text-\[22px\] {
+    font-size: 22px;
   }
-  .text-\[34px\] {
-    font-size: 34px;
-  }
-  .text-\[40px\] {
-    font-size: 40px;
+  .text-\[30px\] {
+    font-size: 30px;
   }
   .leading-none {
     --tw-leading: 1;
@@ -1647,10 +1657,10 @@
       color: color-mix(in oklab, var(--color-white) 70%, transparent);
     }
   }
-  .text-white\/95 {
-    color: color-mix(in srgb, #fff 95%, transparent);
+  .text-white\/90 {
+    color: color-mix(in srgb, #fff 90%, transparent);
     @supports (color: color-mix(in lab, red, red)) {
-      color: color-mix(in oklab, var(--color-white) 95%, transparent);
+      color: color-mix(in oklab, var(--color-white) 90%, transparent);
     }
   }
   .capitalize {
@@ -1675,9 +1685,6 @@
   .opacity-20 {
     opacity: 20%;
   }
-  .opacity-25 {
-    opacity: 25%;
-  }
   .opacity-40 {
     opacity: 40%;
   }
@@ -1692,6 +1699,9 @@
   }
   .opacity-80 {
     opacity: 80%;
+  }
+  .opacity-90 {
+    opacity: 90%;
   }
   .shadow {
     --tw-shadow: 0 1px 3px 0 var(--tw-shadow-color, rgb(0 0 0 / 0.1)), 0 1px 2px -1px var(--tw-shadow-color, rgb(0 0 0 / 0.1));
@@ -1721,16 +1731,20 @@
     --tw-ring-shadow: var(--tw-ring-inset,) 0 0 0 calc(2px + var(--tw-ring-offset-width)) var(--tw-ring-color, currentcolor);
     box-shadow: var(--tw-inset-shadow), var(--tw-inset-ring-shadow), var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow);
   }
+  .ring-\[5px\] {
+    --tw-ring-shadow: var(--tw-ring-inset,) 0 0 0 calc(5px + var(--tw-ring-offset-width)) var(--tw-ring-color, currentcolor);
+    box-shadow: var(--tw-inset-shadow), var(--tw-inset-ring-shadow), var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow);
+  }
   .shadow-black\/10 {
     --tw-shadow-color: color-mix(in srgb, #000 10%, transparent);
     @supports (color: color-mix(in lab, red, red)) {
       --tw-shadow-color: color-mix(in oklab, color-mix(in oklab, var(--color-black) 10%, transparent) var(--tw-shadow-alpha), transparent);
     }
   }
-  .shadow-brand\/25 {
-    --tw-shadow-color: color-mix(in srgb, #168B55 25%, transparent);
+  .shadow-brand\/20 {
+    --tw-shadow-color: color-mix(in srgb, #168B55 20%, transparent);
     @supports (color: color-mix(in lab, red, red)) {
-      --tw-shadow-color: color-mix(in oklab, color-mix(in oklab, var(--color-brand) 25%, transparent) var(--tw-shadow-alpha), transparent);
+      --tw-shadow-color: color-mix(in oklab, color-mix(in oklab, var(--color-brand) 20%, transparent) var(--tw-shadow-alpha), transparent);
     }
   }
   .shadow-brand\/40 {
@@ -1738,6 +1752,9 @@
     @supports (color: color-mix(in lab, red, red)) {
       --tw-shadow-color: color-mix(in oklab, color-mix(in oklab, var(--color-brand) 40%, transparent) var(--tw-shadow-alpha), transparent);
     }
+  }
+  .ring-\[var\(--color-canvas\)\] {
+    --tw-ring-color: var(--color-canvas);
   }
   .ring-brand {
     --tw-ring-color: var(--color-brand);
@@ -1785,6 +1802,10 @@
     transition-property: transform, translate, scale, rotate;
     transition-timing-function: var(--tw-ease, var(--default-transition-timing-function));
     transition-duration: var(--tw-duration, var(--default-transition-duration));
+  }
+  .duration-200 {
+    --tw-duration: 200ms;
+    transition-duration: 200ms;
   }
   .duration-500 {
     --tw-duration: 500ms;
@@ -2047,7 +2068,10 @@ h2 {
 }
 .status-fill {
   height: env(safe-area-inset-top);
-  background: #168B55;
+  background: var(--color-brand);
+}
+html[data-skin="feuille"] .status-fill {
+  background: var(--color-canvas);
 }
 html, body {
   position: fixed;
