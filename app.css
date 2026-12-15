@@ -27,6 +27,8 @@
     --color-emerald-400: oklch(76.5% 0.177 163.223);
     --color-emerald-500: oklch(69.6% 0.17 162.48);
     --color-emerald-700: oklch(50.8% 0.118 165.612);
+    --color-teal-100: oklch(95.3% 0.051 180.801);
+    --color-teal-700: oklch(51.1% 0.096 186.391);
     --color-sky-100: oklch(95.1% 0.026 236.824);
     --color-sky-500: oklch(68.5% 0.169 237.323);
     --color-sky-700: oklch(50% 0.134 242.749);
@@ -420,6 +422,9 @@
   }
   .-mt-1 {
     margin-top: calc(var(--spacing) * -1);
+  }
+  .-mt-2 {
+    margin-top: calc(var(--spacing) * -2);
   }
   .-mt-3 {
     margin-top: calc(var(--spacing) * -3);
@@ -1321,6 +1326,9 @@
   .bg-sky-500 {
     background-color: var(--color-sky-500);
   }
+  .bg-teal-100 {
+    background-color: var(--color-teal-100);
+  }
   .bg-transparent {
     background-color: transparent;
   }
@@ -1820,6 +1828,9 @@
   }
   .text-sky-700 {
     color: var(--color-sky-700);
+  }
+  .text-teal-700 {
+    color: var(--color-teal-700);
   }
   .text-violet-700 {
     color: var(--color-violet-700);
