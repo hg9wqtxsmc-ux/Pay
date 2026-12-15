@@ -1,5 +1,5 @@
-// 331cf287e6 et __FILES__ sont remplacés à la compilation.
-const CACHE = 'payface-331cf287e6';
+// fbcfa41a46 et __FILES__ sont remplacés à la compilation.
+const CACHE = 'payface-fbcfa41a46';
 const FILES = ["./app.css","./app.js","./apple-touch-icon.png","./face-api.js","./face_landmark_68_tiny_model-weights_manifest.json","./face_landmark_68_tiny_model.bin","./face_recognition_model-weights_manifest.json","./face_recognition_model.bin","./icon-192.png","./icon-512.png","./icon-maskable-512.png","./index.html","./inter-400.woff","./inter-600.woff","./inter-700.woff","./jsqr.js","./manifest.webmanifest","./qrcode.js","./splash-1284x2778.png","./tiny_face_detector_model-weights_manifest.json","./tiny_face_detector_model.bin","./version.json"];
 
 self.addEventListener('install', (e) => {
@@ -37,7 +37,7 @@ self.addEventListener('fetch', (e) => {
 // Notifications : affichées par l'application ouverte (showNotification) ou reçues du serveur (Web Push) application fermée.
 self.addEventListener('push', (e) => {
   const d = (() => { try { return e.data.json(); } catch { return {}; } })();
-  e.waitUntil(self.registration.showNotification(d.title || 'PayFace', { body: d.body || '', tag: d.tag, icon: './icon-192.png', badge: './icon-192.png' }));
+  e.waitUntil(self.registration.showNotification(d.title || 'PayFace', { body: d.body || '', tag: d.tag, icon: './icon-192.png', badge: './icon-192.png', ...(d.call ? { requireInteraction: true, renotify: true, vibrate: [500, 250, 500, 250, 500] } : {}) }));
 });
 self.addEventListener('notificationclick', (e) => {
   e.notification.close();
